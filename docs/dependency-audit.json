@@ -1,0 +1,92 @@
+{
+  "checked": "2026-12-28",
+  "advisory_source": "https://osv.dev/",
+  "scope": "Python 3.12 Linux locked runtime and test dependency closure",
+  "results": [
+    {
+      "package": "annotated-doc",
+      "version": "0.0.5",
+      "advisories": []
+    },
+    {
+      "package": "annotated-types",
+      "version": "0.8.0",
+      "advisories": []
+    },
+    {
+      "package": "anyio",
+      "version": "4.14.2",
+      "advisories": []
+    },
+    {
+      "package": "certifi",
+      "version": "2026.10.19",
+      "advisories": []
+    },
+    {
+      "package": "click",
+      "version": "8.4.2",
+      "advisories": []
+    },
+    {
+      "package": "fastapi",
+      "version": "0.141.1",
+      "advisories": []
+    },
+    {
+      "package": "h11",
+      "version": "0.16.0",
+      "advisories": []
+    },
+    {
+      "package": "httpcore",
+      "version": "1.0.9",
+      "advisories": []
+    },
+    {
+      "package": "httpx",
+      "version": "0.28.1",
+      "advisories": []
+    },
+    {
+      "package": "idna",
+      "version": "3.18",
+      "advisories": []
+    },
+    {
+      "package": "lxml",
+      "version": "6.1.1",
+      "advisories": []
+    },
+    {
+      "package": "pydantic",
+      "version": "2.13.4",
+      "advisories": []
+    },
+    {
+      "package": "pydantic_core",
+      "version": "2.46.4",
+      "advisories": []
+    },
+    {
+      "package": "starlette",
+      "version": "1.6.0",
+      "advisories": []
+    },
+    {
+      "package": "typing-inspection",
+      "version": "0.4.3",
+      "advisories": []
+    },
+    {
+      "package": "typing_extensions",
+      "version": "4.16.0",
+      "advisories": []
+    },
+    {
+      "package": "uvicorn",
+      "version": "0.52.1",
+      "advisories": []
+    }
+  ]
+}

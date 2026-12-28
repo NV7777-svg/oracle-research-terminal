@@ -1,0 +1,2 @@
+72/72 warehouse observations exactly match original SEC Company Facts JSON by tag, USD, accession, start/end date and filing date.
+10 source file SHA-256 hashes independently verified.

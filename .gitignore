@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+data/raw/
+*.tmp
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.log
+
+data/oracle.sqlite
+data/oracle.sqlite-*
+ORACLE_Preview.html

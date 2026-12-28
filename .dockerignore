@@ -1,0 +1,9 @@
+data/raw/
+.venv/
+.git/
+.env*
+__pycache__/
+tests/
+
+data/oracle.sqlite
+data/oracle.sqlite-*

@@ -1,0 +1,156 @@
+{
+  "as_of": "2026-12-28",
+  "database_sha256": "e5d3e4f63543a13b30b3b1dbf7a916cb78759dfe64065162b4f12f78249063d8",
+  "source_files": [
+    {
+      "file": "AAPL-facts.json",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad"
+    },
+    {
+      "file": "AAPL-submissions.json",
+      "url": "https://data.sec.gov/submissions/CIK0000320193.json",
+      "sha256": "221a81c10669d7a810d5ced67d05a99b87751a0ea497564b2c52ac51786ee0b6"
+    },
+    {
+      "file": "AAPL-2025-10k.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "sha256": "22cddf0b696b1a2abd7a01b6bf32dba35a22f010c8268f368dd6e5b81bcc799b"
+    },
+    {
+      "file": "MSFT-facts.json",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea"
+    },
+    {
+      "file": "MSFT-submissions.json",
+      "url": "https://data.sec.gov/submissions/CIK0000789019.json",
+      "sha256": "79ffac766dceefdf0106ec4152e1b7d401cb804c791cf99c05abe3f59dbf1ff4"
+    },
+    {
+      "file": "MSFT-2025-10k.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+      "sha256": "d6376b7e25347660e8b4652833b275246c59fa0f5e07d39baaf61d50aaf91c5f"
+    },
+    {
+      "file": "GOOGL-facts.json",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+      "sha256": "e4b7685f57b8d6fc9be74c23dc891dfd81de5716d0551338914385fa11bf43a6"
+    },
+    {
+      "file": "GOOGL-submissions.json",
+      "url": "https://data.sec.gov/submissions/CIK0001652044.json",
+      "sha256": "40dc7622d2545b7a645035f5867aa15d5cf6cd3db45b7961d7a6eb9bf45da9c0"
+    },
+    {
+      "file": "GOOGL-archive-0.json",
+      "url": "https://data.sec.gov/submissions/CIK0001652044-submissions-001.json",
+      "sha256": "bf50564e193f2bf9bf3745189f1f8a6560345a0bcc1ada573a591eceb4d39eb6"
+    },
+    {
+      "file": "GOOGL-2025-10k.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+      "sha256": "e2e8107b726a6684ec0515d907f1c6205a76e9485e5def1bbee94064d94650d2"
+    }
+  ],
+  "filings": [
+    {
+      "ticker": "AAPL",
+      "fiscal_year": 2022,
+      "accession": "0000320193-22-000108",
+      "report_date": "2022-09-24",
+      "filed": "2022-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm"
+    },
+    {
+      "ticker": "AAPL",
+      "fiscal_year": 2023,
+      "accession": "0000320193-23-000106",
+      "report_date": "2023-09-30",
+      "filed": "2023-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm"
+    },
+    {
+      "ticker": "AAPL",
+      "fiscal_year": 2024,
+      "accession": "0000320193-24-000123",
+      "report_date": "2024-09-28",
+      "filed": "2024-11-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm"
+    },
+    {
+      "ticker": "AAPL",
+      "fiscal_year": 2025,
+      "accession": "0000320193-25-000079",
+      "report_date": "2025-09-27",
+      "filed": "2025-10-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm"
+    },
+    {
+      "ticker": "GOOGL",
+      "fiscal_year": 2022,
+      "accession": "0001652044-23-000016",
+      "report_date": "2022-12-31",
+      "filed": "2023-02-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm"
+    },
+    {
+      "ticker": "GOOGL",
+      "fiscal_year": 2023,
+      "accession": "0001652044-24-000022",
+      "report_date": "2023-12-31",
+      "filed": "2024-01-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000022/goog-20231231.htm"
+    },
+    {
+      "ticker": "GOOGL",
+      "fiscal_year": 2024,
+      "accession": "0001652044-25-000014",
+      "report_date": "2024-12-31",
+      "filed": "2025-02-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm"
+    },
+    {
+      "ticker": "GOOGL",
+      "fiscal_year": 2025,
+      "accession": "0001652044-26-000018",
+      "report_date": "2025-12-31",
+      "filed": "2026-02-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+    },
+    {
+      "ticker": "MSFT",
+      "fiscal_year": 2022,
+      "accession": "0001564590-22-026876",
+      "report_date": "2022-06-30",
+      "filed": "2022-07-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459022026876/msft-10k_20220630.htm"
+    },
+    {
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "accession": "0000950170-23-035122",
+      "report_date": "2023-06-30",
+      "filed": "2023-07-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm"
+    },
+    {
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "accession": "0000950170-24-087843",
+      "report_date": "2024-06-30",
+      "filed": "2024-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm"
+    },
+    {
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "accession": "0000950170-25-100235",
+      "report_date": "2025-06-30",
+      "filed": "2025-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm"
+    }
+  ],
+  "fact_count": 72,
+  "passage_count": 1308
+}

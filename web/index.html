@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#201d1b">
+<title>ORACLE | Financial research terminal</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#question">Skip to research</a>
+<header class="topbar"><div class="topbar-inner">
+  <a class="brand" href="#question" aria-label="Oracle research terminal"><svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="6" fill="#c74634"/><path d="M32 12H20a12 12 0 0 0 0 24h12M29 12v24M16 24h20" fill="none" stroke="#fff5ed" stroke-width="2.2" stroke-linecap="square"/></svg><span class="brand-name">ORACLE</span></a>
+  <div class="mode"><span id="health">Connecting…</span></div>
+</div></header>
+<main class="shell">
+  <section class="workspace">
+    <div class="page-intro">
+      <div><h1>Financial research</h1><p id="intro-copy">Compare annual financials or investigate company disclosures using original SEC filings.</p></div>
+      <div class="snapshot" aria-label="Historical data snapshot"><strong>FY2022–2025</strong><span>Snapshot: <span id="snapshot-date">Dec 28, 2026</span></span></div>
+    </div>
+    <div class="universe" aria-label="Companies in coverage"><div id="companies"></div><span class="coverage">Filing text: <span id="filing-coverage">FY2025</span></span></div>
+    <form id="ask" class="query-panel">
+      <label for="question" id="question-label">Ask a research question</label>
+      <div class="inputrow"><textarea id="question" maxlength="650" required rows="2" placeholder="Compare Apple and Microsoft operating margin in 2025" aria-describedby="question-hint"></textarea><button id="submit" type="submit">Research</button></div>
+      <p class="hint" id="question-hint">Include an issuer, annual metric or filing topic, and fiscal year.</p>
+      <div class="example-line"><span>Examples</span><div id="starters"></div><select id="mobile-examples" aria-label="Choose example"><option value="">Choose a research example</option></select></div>
+    </form>
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+    <section class="empty-panel" id="welcome" aria-label="Getting started"><p>Choose a question to start.</p></section>
+    <section id="results" hidden aria-label="Research result">
+      <div class="result-heading"><div><div class="result-kicker" id="result-kicker"></div><h2 id="result-title" tabindex="-1">Research result</h2></div><div class="result-actions"><button id="previous" class="secondary" type="button" hidden>Previous result</button><span id="resultstatus" class="result-status"></span><button id="source-jump" class="secondary" type="button" hidden>Sources</button><button id="export" class="secondary" type="button" hidden>CSV</button><button id="export-brief" class="secondary" type="button" hidden>Brief</button></div></div>
+      <div id="answer" class="answer" hidden></div>
+      <section id="decision-brief" class="decision-brief" aria-label="Decision brief" hidden>
+        <div class="brief-heading"><h3 id="brief-title">Key findings</h3></div>
+        <ul id="brief-findings" class="brief-findings"></ul>
+        <div class="brief-context"><div><h4>Why it matters</h4><p id="brief-implication"></p></div><div><h4>Decision</h4><p id="brief-decision"></p></div></div>
+        <div id="brief-action-box" class="brief-action-box"><h4>Next steps</h4><div id="brief-actions"></div></div>
+      </section>
+      <section id="financial" class="financial-panel" hidden aria-label="Financial comparison">
+        <div class="financial-heading"><h3 id="financial-title">Comparison</h3><span id="financial-caption"></span></div><div id="chart" class="metric-grid"></div>
+        <div id="formula" class="formula" hidden></div>
+      </section>
+      <div id="gaps" class="gaps" hidden></div>
+      <details id="source-section" class="sources" hidden>
+        <summary class="section-head" id="source-title"><span>Sources</span><span id="count"></span></summary>
+        <p class="source-intro">Original SEC annual reports and the facts used in this result. <a href="https://www.sec.gov/search-filings/edgar-application-programming-interfaces" target="_blank" rel="noopener noreferrer">SEC EDGAR documentation</a>.</p>
+        <div id="evidence"></div>
+        <details id="source-mapping" class="audit-panel" hidden><summary>Metric and finding references</summary><ol id="source-map"></ol></details>
+      </details>
+      <details id="trace-panel" class="audit-panel"><summary>Execution details</summary><ol id="trace"></ol></details>
+    </section>
+    <footer>Independent research project by Vince Nguyen. Not affiliated with Oracle Corporation or the companies analyzed. Historical research only; not investment advice.</footer>
+  </section>
+</main>
+</body></html>
